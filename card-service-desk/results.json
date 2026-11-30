@@ -526,5 +526,17 @@
     "n": 72,
     "passes": 0,
     "expected": 72
+  },
+  {
+    "date": "2026-11-30",
+    "sha": "13d6397",
+    "image": "262b221",
+    "candidate_id": "cand_orws1ixxpz06hvnzyabal",
+    "pass_rate": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 5.065117335504446,
+    "n": 72,
+    "passes": 0,
+    "expected": 72
   }
 ]
