@@ -538,5 +538,17 @@
     "n": 72,
     "passes": 0,
     "expected": 72
+  },
+  {
+    "date": "2026-12-01",
+    "sha": "13d6397",
+    "image": "e90dd56",
+    "candidate_id": "cand_t0dxdghtn5c6f9aanclff",
+    "pass_rate": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 5.065117335504446,
+    "n": 72,
+    "passes": 0,
+    "expected": 72
   }
 ]
