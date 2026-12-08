@@ -8,128 +8,130 @@
   .band,.line{stroke:#3fb68b} .dot{fill:#3fb68b} .hollow{fill:#0d1117;stroke:#3fb68b}
 }</style>
 <text class="title" x="48" y="24">card-service-desk · 24 tasks × 3 repeats · bars = 95% interval</text>
-<text class="sub" x="48" y="42">updated 2026-12-07 06:13 UTC</text>
+<text class="sub" x="48" y="42">updated 2026-12-08 06:09 UTC</text>
 <line class="grid" x1="48" x2="736" y1="280.0" y2="280.0"/>
 <text class="axis" x="40" y="284.0" text-anchor="end">0</text>
 <line class="grid" x1="48" x2="736" y1="170.0" y2="170.0"/>
 <text class="axis" x="40" y="174.0" text-anchor="end">50</text>
 <line class="grid" x1="48" x2="736" y1="60.0" y2="60.0"/>
 <text class="axis" x="40" y="64.0" text-anchor="end">100</text>
-<polyline class="line" points="54.6,145.6 67.8,142.5 81.1,148.6 94.3,142.5 107.5,139.4 120.8,142.5 134.0,142.5 147.2,139.4 160.5,142.5 173.7,145.6 186.9,142.5 200.2,142.5 213.4,146.8 226.6,142.5 239.8,145.6 253.1,142.5 266.3,148.6 279.5,142.5 292.8,145.6 306.0,139.4 319.2,145.6 332.5,142.5 345.7,139.4 358.9,142.5 372.2,139.4 385.4,142.5 398.6,142.5 411.8,142.5 425.1,142.5 438.3,140.9 451.5,139.4 464.8,139.4 478.0,142.5 491.2,145.6 504.5,280.0 517.7,280.0 530.9,280.0 544.2,280.0 557.4,280.0 570.6,280.0 583.8,280.0 597.1,280.0 610.3,280.0 623.5,280.0 636.8,280.0 650.0,280.0 663.2,280.0 676.5,280.0 689.7,280.0 702.9,280.0 716.2,280.0 729.4,280.0"/>
-<line class="band" x1="54.6" x2="54.6" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="54.6" cy="145.6" r="4.5"><title>2026-10-17 (5c79f81): 44/72 passed, 61%</title></circle>
-<line class="band" x1="67.8" x2="67.8" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="67.8" cy="142.5" r="4.5"><title>2026-10-18 (5c79f81): 45/72 passed, 62%</title></circle>
-<line class="band" x1="81.1" x2="81.1" y1="174.0" y2="125.4"/>
-<circle class="dot" cx="81.1" cy="148.6" r="4.5"><title>2026-10-19 (13d6397): 43/72 passed, 60%</title></circle>
-<line class="band" x1="94.3" x2="94.3" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="94.3" cy="142.5" r="4.5"><title>2026-10-20 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="107.5" x2="107.5" y1="164.8" y2="117.2"/>
-<circle class="dot" cx="107.5" cy="139.4" r="4.5"><title>2026-10-21 (13d6397): 46/72 passed, 64%</title></circle>
-<line class="band" x1="120.8" x2="120.8" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="120.8" cy="142.5" r="4.5"><title>2026-10-22 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="134.0" x2="134.0" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="134.0" cy="142.5" r="4.5"><title>2026-10-23 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="147.2" x2="147.2" y1="164.8" y2="117.2"/>
-<circle class="dot" cx="147.2" cy="139.4" r="4.5"><title>2026-10-24 (13d6397): 46/72 passed, 64%</title></circle>
-<line class="band" x1="160.5" x2="160.5" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="160.5" cy="142.5" r="4.5"><title>2026-10-25 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="173.7" x2="173.7" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="173.7" cy="145.6" r="4.5"><title>2026-10-26 (13d6397): 44/72 passed, 61%</title></circle>
-<line class="band" x1="186.9" x2="186.9" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="186.9" cy="142.5" r="4.5"><title>2026-10-27 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="200.2" x2="200.2" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="200.2" cy="142.5" r="4.5"><title>2026-10-28 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="213.4" x2="213.4" y1="172.3" y2="123.6"/>
-<circle class="hollow" cx="213.4" cy="146.8" r="4.5"><title>2026-10-29 (13d6397): 43/71 passed, 61%</title></circle>
-<text class="axis" x="220.4" y="139.8">71/72</text>
-<line class="band" x1="226.6" x2="226.6" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="226.6" cy="142.5" r="4.5"><title>2026-10-30 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="239.8" x2="239.8" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="239.8" cy="145.6" r="4.5"><title>2026-10-31 (13d6397): 44/72 passed, 61%</title></circle>
-<line class="band" x1="253.1" x2="253.1" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="253.1" cy="142.5" r="4.5"><title>2026-11-01 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="266.3" x2="266.3" y1="174.0" y2="125.4"/>
-<circle class="dot" cx="266.3" cy="148.6" r="4.5"><title>2026-11-02 (13d6397): 43/72 passed, 60%</title></circle>
-<line class="band" x1="279.5" x2="279.5" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="279.5" cy="142.5" r="4.5"><title>2026-11-03 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="292.8" x2="292.8" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="292.8" cy="145.6" r="4.5"><title>2026-11-04 (13d6397): 44/72 passed, 61%</title></circle>
-<line class="band" x1="306.0" x2="306.0" y1="164.8" y2="117.2"/>
-<circle class="dot" cx="306.0" cy="139.4" r="4.5"><title>2026-11-05 (13d6397): 46/72 passed, 64%</title></circle>
-<line class="band" x1="319.2" x2="319.2" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="319.2" cy="145.6" r="4.5"><title>2026-11-06 (13d6397): 44/72 passed, 61%</title></circle>
-<line class="band" x1="332.5" x2="332.5" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="332.5" cy="142.5" r="4.5"><title>2026-11-07 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="345.7" x2="345.7" y1="164.8" y2="117.2"/>
-<circle class="dot" cx="345.7" cy="139.4" r="4.5"><title>2026-11-08 (13d6397): 46/72 passed, 64%</title></circle>
-<line class="band" x1="358.9" x2="358.9" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="358.9" cy="142.5" r="4.5"><title>2026-11-09 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="372.2" x2="372.2" y1="164.8" y2="117.2"/>
-<circle class="dot" cx="372.2" cy="139.4" r="4.5"><title>2026-11-10 (13d6397): 46/72 passed, 64%</title></circle>
-<line class="band" x1="385.4" x2="385.4" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="385.4" cy="142.5" r="4.5"><title>2026-11-11 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="398.6" x2="398.6" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="398.6" cy="142.5" r="4.5"><title>2026-11-12 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="411.8" x2="411.8" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="411.8" cy="142.5" r="4.5"><title>2026-11-13 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="425.1" x2="425.1" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="425.1" cy="142.5" r="4.5"><title>2026-11-14 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="438.3" x2="438.3" y1="167.0" y2="117.9"/>
-<circle class="hollow" cx="438.3" cy="140.9" r="4.5"><title>2026-11-15 (13d6397): 43/68 passed, 63%</title></circle>
-<text class="axis" x="445.3" y="133.9">68/72</text>
-<line class="band" x1="451.5" x2="451.5" y1="164.8" y2="117.2"/>
-<circle class="dot" cx="451.5" cy="139.4" r="4.5"><title>2026-11-16 (13d6397): 46/72 passed, 64%</title></circle>
-<line class="band" x1="464.8" x2="464.8" y1="164.8" y2="117.2"/>
-<circle class="dot" cx="464.8" cy="139.4" r="4.5"><title>2026-11-17 (13d6397): 46/72 passed, 64%</title></circle>
-<line class="band" x1="478.0" x2="478.0" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="478.0" cy="142.5" r="4.5"><title>2026-11-18 (13d6397): 45/72 passed, 62%</title></circle>
-<line class="band" x1="491.2" x2="491.2" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="491.2" cy="145.6" r="4.5"><title>2026-11-19 (13d6397): 44/72 passed, 61%</title></circle>
-<line class="band" x1="504.5" x2="504.5" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="504.5" cy="280.0" r="4.5"><title>2026-11-20 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="517.7" x2="517.7" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="517.7" cy="280.0" r="4.5"><title>2026-11-21 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="530.9" x2="530.9" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="530.9" cy="280.0" r="4.5"><title>2026-11-22 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="544.2" x2="544.2" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="544.2" cy="280.0" r="4.5"><title>2026-11-23 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="557.4" x2="557.4" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="557.4" cy="280.0" r="4.5"><title>2026-11-24 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="570.6" x2="570.6" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="570.6" cy="280.0" r="4.5"><title>2026-11-25 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="583.8" x2="583.8" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="583.8" cy="280.0" r="4.5"><title>2026-11-26 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="597.1" x2="597.1" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="597.1" cy="280.0" r="4.5"><title>2026-11-27 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="610.3" x2="610.3" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="610.3" cy="280.0" r="4.5"><title>2026-11-28 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="623.5" x2="623.5" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="623.5" cy="280.0" r="4.5"><title>2026-11-29 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="636.8" x2="636.8" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="636.8" cy="280.0" r="4.5"><title>2026-11-30 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="650.0" x2="650.0" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="650.0" cy="280.0" r="4.5"><title>2026-12-01 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="663.2" x2="663.2" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="663.2" cy="280.0" r="4.5"><title>2026-12-02 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="676.5" x2="676.5" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="676.5" cy="280.0" r="4.5"><title>2026-12-03 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="689.7" x2="689.7" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="689.7" cy="280.0" r="4.5"><title>2026-12-04 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="702.9" x2="702.9" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="702.9" cy="280.0" r="4.5"><title>2026-12-05 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="716.2" x2="716.2" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="716.2" cy="280.0" r="4.5"><title>2026-12-06 (13d6397): 0/72 passed, 0%</title></circle>
-<line class="band" x1="729.4" x2="729.4" y1="280.0" y2="268.9"/>
-<circle class="dot" cx="729.4" cy="280.0" r="4.5"><title>2026-12-07 (13d6397): 0/72 passed, 0%</title></circle>
-<text class="axis" x="54.6" y="304" text-anchor="middle">10-17</text>
-<text class="axis" x="134.0" y="304" text-anchor="middle">10-23</text>
-<text class="axis" x="213.4" y="304" text-anchor="middle">10-29</text>
-<text class="axis" x="292.8" y="304" text-anchor="middle">11-04</text>
-<text class="axis" x="372.2" y="304" text-anchor="middle">11-10</text>
-<text class="axis" x="451.5" y="304" text-anchor="middle">11-16</text>
-<text class="axis" x="530.9" y="304" text-anchor="middle">11-22</text>
-<text class="axis" x="610.3" y="304" text-anchor="middle">11-28</text>
-<text class="axis" x="689.7" y="304" text-anchor="middle">12-04</text>
-<text class="axis" x="729.4" y="304" text-anchor="middle">12-07</text>
+<polyline class="line" points="54.5,145.6 67.5,142.5 80.5,148.6 93.4,142.5 106.4,139.4 119.4,142.5 132.4,142.5 145.4,139.4 158.3,142.5 171.3,145.6 184.3,142.5 197.3,142.5 210.3,146.8 223.2,142.5 236.2,145.6 249.2,142.5 262.2,148.6 275.2,142.5 288.2,145.6 301.1,139.4 314.1,145.6 327.1,142.5 340.1,139.4 353.1,142.5 366.0,139.4 379.0,142.5 392.0,142.5 405.0,142.5 418.0,142.5 430.9,140.9 443.9,139.4 456.9,139.4 469.9,142.5 482.9,145.6 495.8,280.0 508.8,280.0 521.8,280.0 534.8,280.0 547.8,280.0 560.8,280.0 573.7,280.0 586.7,280.0 599.7,280.0 612.7,280.0 625.7,280.0 638.6,280.0 651.6,280.0 664.6,280.0 677.6,280.0 690.6,280.0 703.5,280.0 716.5,280.0 729.5,280.0"/>
+<line class="band" x1="54.5" x2="54.5" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="54.5" cy="145.6" r="4.5"><title>2026-10-17 (5c79f81): 44/72 passed, 61%</title></circle>
+<line class="band" x1="67.5" x2="67.5" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="67.5" cy="142.5" r="4.5"><title>2026-10-18 (5c79f81): 45/72 passed, 62%</title></circle>
+<line class="band" x1="80.5" x2="80.5" y1="174.0" y2="125.4"/>
+<circle class="dot" cx="80.5" cy="148.6" r="4.5"><title>2026-10-19 (13d6397): 43/72 passed, 60%</title></circle>
+<line class="band" x1="93.4" x2="93.4" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="93.4" cy="142.5" r="4.5"><title>2026-10-20 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="106.4" x2="106.4" y1="164.8" y2="117.2"/>
+<circle class="dot" cx="106.4" cy="139.4" r="4.5"><title>2026-10-21 (13d6397): 46/72 passed, 64%</title></circle>
+<line class="band" x1="119.4" x2="119.4" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="119.4" cy="142.5" r="4.5"><title>2026-10-22 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="132.4" x2="132.4" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="132.4" cy="142.5" r="4.5"><title>2026-10-23 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="145.4" x2="145.4" y1="164.8" y2="117.2"/>
+<circle class="dot" cx="145.4" cy="139.4" r="4.5"><title>2026-10-24 (13d6397): 46/72 passed, 64%</title></circle>
+<line class="band" x1="158.3" x2="158.3" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="158.3" cy="142.5" r="4.5"><title>2026-10-25 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="171.3" x2="171.3" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="171.3" cy="145.6" r="4.5"><title>2026-10-26 (13d6397): 44/72 passed, 61%</title></circle>
+<line class="band" x1="184.3" x2="184.3" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="184.3" cy="142.5" r="4.5"><title>2026-10-27 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="197.3" x2="197.3" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="197.3" cy="142.5" r="4.5"><title>2026-10-28 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="210.3" x2="210.3" y1="172.3" y2="123.6"/>
+<circle class="hollow" cx="210.3" cy="146.8" r="4.5"><title>2026-10-29 (13d6397): 43/71 passed, 61%</title></circle>
+<text class="axis" x="217.3" y="139.8">71/72</text>
+<line class="band" x1="223.2" x2="223.2" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="223.2" cy="142.5" r="4.5"><title>2026-10-30 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="236.2" x2="236.2" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="236.2" cy="145.6" r="4.5"><title>2026-10-31 (13d6397): 44/72 passed, 61%</title></circle>
+<line class="band" x1="249.2" x2="249.2" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="249.2" cy="142.5" r="4.5"><title>2026-11-01 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="262.2" x2="262.2" y1="174.0" y2="125.4"/>
+<circle class="dot" cx="262.2" cy="148.6" r="4.5"><title>2026-11-02 (13d6397): 43/72 passed, 60%</title></circle>
+<line class="band" x1="275.2" x2="275.2" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="275.2" cy="142.5" r="4.5"><title>2026-11-03 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="288.2" x2="288.2" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="288.2" cy="145.6" r="4.5"><title>2026-11-04 (13d6397): 44/72 passed, 61%</title></circle>
+<line class="band" x1="301.1" x2="301.1" y1="164.8" y2="117.2"/>
+<circle class="dot" cx="301.1" cy="139.4" r="4.5"><title>2026-11-05 (13d6397): 46/72 passed, 64%</title></circle>
+<line class="band" x1="314.1" x2="314.1" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="314.1" cy="145.6" r="4.5"><title>2026-11-06 (13d6397): 44/72 passed, 61%</title></circle>
+<line class="band" x1="327.1" x2="327.1" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="327.1" cy="142.5" r="4.5"><title>2026-11-07 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="340.1" x2="340.1" y1="164.8" y2="117.2"/>
+<circle class="dot" cx="340.1" cy="139.4" r="4.5"><title>2026-11-08 (13d6397): 46/72 passed, 64%</title></circle>
+<line class="band" x1="353.1" x2="353.1" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="353.1" cy="142.5" r="4.5"><title>2026-11-09 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="366.0" x2="366.0" y1="164.8" y2="117.2"/>
+<circle class="dot" cx="366.0" cy="139.4" r="4.5"><title>2026-11-10 (13d6397): 46/72 passed, 64%</title></circle>
+<line class="band" x1="379.0" x2="379.0" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="379.0" cy="142.5" r="4.5"><title>2026-11-11 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="392.0" x2="392.0" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="392.0" cy="142.5" r="4.5"><title>2026-11-12 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="405.0" x2="405.0" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="405.0" cy="142.5" r="4.5"><title>2026-11-13 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="418.0" x2="418.0" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="418.0" cy="142.5" r="4.5"><title>2026-11-14 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="430.9" x2="430.9" y1="167.0" y2="117.9"/>
+<circle class="hollow" cx="430.9" cy="140.9" r="4.5"><title>2026-11-15 (13d6397): 43/68 passed, 63%</title></circle>
+<text class="axis" x="437.9" y="133.9">68/72</text>
+<line class="band" x1="443.9" x2="443.9" y1="164.8" y2="117.2"/>
+<circle class="dot" cx="443.9" cy="139.4" r="4.5"><title>2026-11-16 (13d6397): 46/72 passed, 64%</title></circle>
+<line class="band" x1="456.9" x2="456.9" y1="164.8" y2="117.2"/>
+<circle class="dot" cx="456.9" cy="139.4" r="4.5"><title>2026-11-17 (13d6397): 46/72 passed, 64%</title></circle>
+<line class="band" x1="469.9" x2="469.9" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="469.9" cy="142.5" r="4.5"><title>2026-11-18 (13d6397): 45/72 passed, 62%</title></circle>
+<line class="band" x1="482.9" x2="482.9" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="482.9" cy="145.6" r="4.5"><title>2026-11-19 (13d6397): 44/72 passed, 61%</title></circle>
+<line class="band" x1="495.8" x2="495.8" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="495.8" cy="280.0" r="4.5"><title>2026-11-20 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="508.8" x2="508.8" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="508.8" cy="280.0" r="4.5"><title>2026-11-21 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="521.8" x2="521.8" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="521.8" cy="280.0" r="4.5"><title>2026-11-22 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="534.8" x2="534.8" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="534.8" cy="280.0" r="4.5"><title>2026-11-23 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="547.8" x2="547.8" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="547.8" cy="280.0" r="4.5"><title>2026-11-24 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="560.8" x2="560.8" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="560.8" cy="280.0" r="4.5"><title>2026-11-25 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="573.7" x2="573.7" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="573.7" cy="280.0" r="4.5"><title>2026-11-26 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="586.7" x2="586.7" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="586.7" cy="280.0" r="4.5"><title>2026-11-27 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="599.7" x2="599.7" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="599.7" cy="280.0" r="4.5"><title>2026-11-28 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="612.7" x2="612.7" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="612.7" cy="280.0" r="4.5"><title>2026-11-29 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="625.7" x2="625.7" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="625.7" cy="280.0" r="4.5"><title>2026-11-30 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="638.6" x2="638.6" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="638.6" cy="280.0" r="4.5"><title>2026-12-01 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="651.6" x2="651.6" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="651.6" cy="280.0" r="4.5"><title>2026-12-02 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="664.6" x2="664.6" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="664.6" cy="280.0" r="4.5"><title>2026-12-03 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="677.6" x2="677.6" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="677.6" cy="280.0" r="4.5"><title>2026-12-04 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="690.6" x2="690.6" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="690.6" cy="280.0" r="4.5"><title>2026-12-05 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="703.5" x2="703.5" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="703.5" cy="280.0" r="4.5"><title>2026-12-06 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="716.5" x2="716.5" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="716.5" cy="280.0" r="4.5"><title>2026-12-07 (13d6397): 0/72 passed, 0%</title></circle>
+<line class="band" x1="729.5" x2="729.5" y1="280.0" y2="268.9"/>
+<circle class="dot" cx="729.5" cy="280.0" r="4.5"><title>2026-12-08 (13d6397): 0/72 passed, 0%</title></circle>
+<text class="axis" x="54.5" y="304" text-anchor="middle">10-17</text>
+<text class="axis" x="132.4" y="304" text-anchor="middle">10-23</text>
+<text class="axis" x="210.3" y="304" text-anchor="middle">10-29</text>
+<text class="axis" x="288.2" y="304" text-anchor="middle">11-04</text>
+<text class="axis" x="366.0" y="304" text-anchor="middle">11-10</text>
+<text class="axis" x="443.9" y="304" text-anchor="middle">11-16</text>
+<text class="axis" x="521.8" y="304" text-anchor="middle">11-22</text>
+<text class="axis" x="599.7" y="304" text-anchor="middle">11-28</text>
+<text class="axis" x="677.6" y="304" text-anchor="middle">12-04</text>
+<text class="axis" x="729.5" y="304" text-anchor="middle">12-08</text>
 </svg>
