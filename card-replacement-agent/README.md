@@ -114,7 +114,7 @@ default, so none is required.
 | `CARD_REPLACEMENT_IMAGES_TO_KEEP` | `30` | How many of the newest images the retention workflow keeps |
 
 A manual run (Actions → Run workflow) can also name a different trial, to try a change without
-adding a point to the `nightly` series; its result stays in the run's summary and on bench, and
+adding a point to the `hill-climbing` series; its result stays in the run's summary and on bench, and
 the published chart is left alone. The schedule itself is the `cron` line in each workflow:
 GitHub does not read it from a variable.
 
