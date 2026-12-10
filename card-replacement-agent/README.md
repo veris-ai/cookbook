@@ -114,7 +114,7 @@ default, so none is required.
 | `CARD_REPLACEMENT_IMAGES_TO_KEEP` | `30` | How many of the newest images the retention workflow keeps |
 
 A manual run (Actions → Run workflow) can also name a different trial, to try a change without
-adding a point to the `nightly` series; its result stays in the run's summary and on bench, and
+adding a point to the `hill-climbing` series; its result stays in the run's summary and on bench, and
 the published chart is left alone. The schedule itself is the `cron` line in each workflow:
 GitHub does not read it from a variable.
 
@@ -125,8 +125,9 @@ The nightly job needs a bench that already exists; it only adds candidates to it
 1. **Twin world.** With the `veris` CLI, create an environment with the twins the agent uses (here a
    Postgres twin), boot it, load the customers and cards the tasks talk about, and save it as a
    snapshot (`veris env create`, `veris up`, `veris snapshot create`).
-2. **Bench.** In the bench console, create a bench with an exam of tasks, a world bound to that
-   snapshot, and the agent's secrets as candidate environment (here `OPENAI_API_KEY`).
+2. **Bench.** In the bench console, create a bench with an exam of tasks and a world bound to that
+   snapshot. Add an OpenAI key in the workspace settings: `"platform_keys": ["openai"]` in
+   [`bench/candidate.json`](bench/candidate.json) passes it to the agent as `OPENAI_API_KEY`.
 3. **GitHub.** In a GitHub environment (`bench-dev` or `bench-prod`), set the variables `BENCH_API`,
    `BENCH_CONSOLE` and `CARD_REPLACEMENT_BENCH_ID`, and the secret `BENCH_API_KEY` (a workspace API
    key from the bench console).
