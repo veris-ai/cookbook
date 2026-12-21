@@ -8,40 +8,43 @@
   .band,.line{stroke:#3fb68b} .dot{fill:#3fb68b} .hollow{fill:#0d1117;stroke:#3fb68b}
 }</style>
 <text class="title" x="48" y="24">card-service-desk · 24 tasks × 3 repeats · bars = 95% interval</text>
-<text class="sub" x="48" y="42">updated 2026-12-20 06:07 UTC</text>
+<text class="sub" x="48" y="42">updated 2026-12-21 06:11 UTC</text>
 <line class="grid" x1="48" x2="736" y1="280.0" y2="280.0"/>
 <text class="axis" x="40" y="284.0" text-anchor="end">0</text>
 <line class="grid" x1="48" x2="736" y1="170.0" y2="170.0"/>
 <text class="axis" x="40" y="174.0" text-anchor="end">50</text>
 <line class="grid" x1="48" x2="736" y1="60.0" y2="60.0"/>
 <text class="axis" x="40" y="64.0" text-anchor="end">100</text>
-<polyline class="line" points="79.3,145.6 141.8,145.6 204.4,142.5 266.9,145.6 329.5,145.6 392.0,142.5 454.5,145.6 517.1,139.4 579.6,145.6 642.2,142.5 704.7,145.6"/>
-<line class="band" x1="79.3" x2="79.3" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="79.3" cy="145.6" r="4.5"><title>2026-12-10 (101f62f): 44/72 passed, 61%</title></circle>
-<line class="band" x1="141.8" x2="141.8" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="141.8" cy="145.6" r="4.5"><title>2026-12-11 (101f62f): 44/72 passed, 61%</title></circle>
-<line class="band" x1="204.4" x2="204.4" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="204.4" cy="142.5" r="4.5"><title>2026-12-12 (101f62f): 45/72 passed, 62%</title></circle>
-<line class="band" x1="266.9" x2="266.9" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="266.9" cy="145.6" r="4.5"><title>2026-12-13 (101f62f): 44/72 passed, 61%</title></circle>
-<line class="band" x1="329.5" x2="329.5" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="329.5" cy="145.6" r="4.5"><title>2026-12-14 (101f62f): 44/72 passed, 61%</title></circle>
-<line class="band" x1="392.0" x2="392.0" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="392.0" cy="142.5" r="4.5"><title>2026-12-15 (101f62f): 45/72 passed, 62%</title></circle>
-<line class="band" x1="454.5" x2="454.5" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="454.5" cy="145.6" r="4.5"><title>2026-12-16 (101f62f): 44/72 passed, 61%</title></circle>
-<line class="band" x1="517.1" x2="517.1" y1="164.8" y2="117.2"/>
-<circle class="dot" cx="517.1" cy="139.4" r="4.5"><title>2026-12-17 (101f62f): 46/72 passed, 64%</title></circle>
-<line class="band" x1="579.6" x2="579.6" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="579.6" cy="145.6" r="4.5"><title>2026-12-18 (101f62f): 44/72 passed, 61%</title></circle>
-<line class="band" x1="642.2" x2="642.2" y1="167.9" y2="119.9"/>
-<circle class="dot" cx="642.2" cy="142.5" r="4.5"><title>2026-12-19 (101f62f): 45/72 passed, 62%</title></circle>
-<line class="band" x1="704.7" x2="704.7" y1="171.0" y2="122.6"/>
-<circle class="dot" cx="704.7" cy="145.6" r="4.5"><title>2026-12-20 (101f62f): 44/72 passed, 61%</title></circle>
-<text class="axis" x="79.3" y="304" text-anchor="middle">12-10</text>
-<text class="axis" x="204.4" y="304" text-anchor="middle">12-12</text>
-<text class="axis" x="329.5" y="304" text-anchor="middle">12-14</text>
-<text class="axis" x="454.5" y="304" text-anchor="middle">12-16</text>
-<text class="axis" x="579.6" y="304" text-anchor="middle">12-18</text>
-<text class="axis" x="704.7" y="304" text-anchor="middle">12-20</text>
+<polyline class="line" points="76.7,145.6 134.0,145.6 191.3,142.5 248.7,145.6 306.0,145.6 363.3,142.5 420.7,145.6 478.0,139.4 535.3,145.6 592.7,142.5 650.0,145.6 707.3,142.5"/>
+<line class="band" x1="76.7" x2="76.7" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="76.7" cy="145.6" r="4.5"><title>2026-12-10 (101f62f): 44/72 passed, 61%</title></circle>
+<line class="band" x1="134.0" x2="134.0" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="134.0" cy="145.6" r="4.5"><title>2026-12-11 (101f62f): 44/72 passed, 61%</title></circle>
+<line class="band" x1="191.3" x2="191.3" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="191.3" cy="142.5" r="4.5"><title>2026-12-12 (101f62f): 45/72 passed, 62%</title></circle>
+<line class="band" x1="248.7" x2="248.7" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="248.7" cy="145.6" r="4.5"><title>2026-12-13 (101f62f): 44/72 passed, 61%</title></circle>
+<line class="band" x1="306.0" x2="306.0" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="306.0" cy="145.6" r="4.5"><title>2026-12-14 (101f62f): 44/72 passed, 61%</title></circle>
+<line class="band" x1="363.3" x2="363.3" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="363.3" cy="142.5" r="4.5"><title>2026-12-15 (101f62f): 45/72 passed, 62%</title></circle>
+<line class="band" x1="420.7" x2="420.7" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="420.7" cy="145.6" r="4.5"><title>2026-12-16 (101f62f): 44/72 passed, 61%</title></circle>
+<line class="band" x1="478.0" x2="478.0" y1="164.8" y2="117.2"/>
+<circle class="dot" cx="478.0" cy="139.4" r="4.5"><title>2026-12-17 (101f62f): 46/72 passed, 64%</title></circle>
+<line class="band" x1="535.3" x2="535.3" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="535.3" cy="145.6" r="4.5"><title>2026-12-18 (101f62f): 44/72 passed, 61%</title></circle>
+<line class="band" x1="592.7" x2="592.7" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="592.7" cy="142.5" r="4.5"><title>2026-12-19 (101f62f): 45/72 passed, 62%</title></circle>
+<line class="band" x1="650.0" x2="650.0" y1="171.0" y2="122.6"/>
+<circle class="dot" cx="650.0" cy="145.6" r="4.5"><title>2026-12-20 (101f62f): 44/72 passed, 61%</title></circle>
+<line class="band" x1="707.3" x2="707.3" y1="167.9" y2="119.9"/>
+<circle class="dot" cx="707.3" cy="142.5" r="4.5"><title>2026-12-21 (101f62f): 45/72 passed, 62%</title></circle>
+<text class="axis" x="76.7" y="304" text-anchor="middle">12-10</text>
+<text class="axis" x="191.3" y="304" text-anchor="middle">12-12</text>
+<text class="axis" x="306.0" y="304" text-anchor="middle">12-14</text>
+<text class="axis" x="420.7" y="304" text-anchor="middle">12-16</text>
+<text class="axis" x="535.3" y="304" text-anchor="middle">12-18</text>
+<text class="axis" x="650.0" y="304" text-anchor="middle">12-20</text>
+<text class="axis" x="707.3" y="304" text-anchor="middle">12-21</text>
 </svg>
