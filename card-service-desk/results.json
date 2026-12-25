@@ -178,5 +178,17 @@
     "n": 72,
     "passes": 46,
     "expected": 72
+  },
+  {
+    "date": "2026-12-25",
+    "sha": "101f62f",
+    "image": "eff11ed",
+    "candidate_id": "cand_ar4uj7ocjvzsivmfilmia",
+    "pass_rate": 59.72222222222222,
+    "ci_low": 48.18067159467256,
+    "ci_high": 70.27888892342379,
+    "n": 72,
+    "passes": 43,
+    "expected": 72
   }
 ]
